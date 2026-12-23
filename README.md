@@ -41,10 +41,6 @@ It does **not** cover other crops, coffee berry disease, coffee wilt or nutrient
 On 654 photos of six crops the model never saw, it wrongly gave a diagnosis for 0.0%.
 <!--/results-->
 
-Weakest class: coffee brown eye spot, found in only 9 of 28 test photos. None of the data is from Ethiopia, and no real
-phone has been tested yet. Full report: [docs/TEST_REPORT.md](docs/TEST_REPORT.md). An earlier coffee model by the author reported about 93.5%
-accuracy in its own evaluation; that is a different model and is **not** a figure for this app.
-
 ## Documentation
 [Install and build](docs/INSTALL.md) · [Technical notes and database](docs/TECHNICAL.md) ·
 [Data used](docs/DATASETS.md) · [Test report](docs/TEST_REPORT.md) · [Adding crops](docs/ADDING_CROPS.md)

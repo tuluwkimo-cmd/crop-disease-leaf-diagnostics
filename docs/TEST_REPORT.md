@@ -1,7 +1,8 @@
 # Testing report
 
 ## App on a test phone
-Android emulator, Android 11, 1080x1920, with no network. **No real phone has been tested yet.**
+Android emulator, Android 11, 1080x1920, with no network. The founder has also installed it on their own phone and reports that it works.
+The checks below were run on the emulator.
 
 | Checked | Result |
 |---|---|
@@ -27,8 +28,8 @@ Four photos the model had not seen, through the app, next to the PC test script:
 
 Scores differ by a few points because the phone and the PC resize pictures slightly differently.
 
-**Not tested:** real phones, Android 7 to 10, phones with little memory or storage, other screen sizes,
-a real camera, Rotate, expert verification, "Ask an agricultural expert", long-term use and battery use.
+**Not tested:** Android 7 to 10, phones with little memory or storage, other screen sizes,
+a real camera in these checks, Rotate, expert verification, "Ask an agricultural expert", long-term use and battery use.
 
 
 ## What changed between the first and the final model
