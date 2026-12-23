@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- To add a language, copy this file and arrays.xml to values-om/ (Afaan Oromo) or values-am/ (Amharic). -->
+<resources>
+    <string name="app_name">Leaf Diagnostics</string>
+    <string name="tagline">Identify. Understand. Protect.</string>
+    <string name="statement">CROP-DISEASE LEAF DIAGNOSTICS\nIdentify. Understand. Protect.\nAI-powered crop disease identification for better agricultural decisions.</string>
+    <string name="welcome">Welcome</string>
+    <string name="welcome_name">Welcome, %1$s</string>
+    <string name="recent">Recent activity</string>
+    <string name="scan_leaf">Scan a Leaf</string>
+    <string name="scan_title">Scan a Leaf</string>
+    <string name="result_title">Result</string>
+    <string name="history_title">Diagnostic History</string>
+    <string name="saved_title">Saved Results</string>
+    <string name="compare_title">Compare two photos</string>
+    <string name="library_title">Disease Library</string>
+    <string name="identify_title">Identify a Disease</string>
+    <string name="info_title">Agricultural Information</string>
+    <string name="about_title">About This Application</string>
+    <string name="founder_title">About the Founder</string>
+    <string name="data_title">My data and settings</string>
+
+    <string name="which_crop">Which crop is this leaf from?</string>
+    <string name="crop_coffee">Coffee</string>
+    <string name="crop_bean">Common bean</string>
+    <string name="crop_unsure">I am not sure</string>
+    <string name="tips_title">How to take a useful photo</string>
+    <string name="take_photo">Take a photo</string>
+    <string name="choose_photo">Choose from gallery</string>
+    <string name="why_camera">The app asks for no permissions. It only receives the one photo you take or choose.</string>
+    <string name="no_camera">No camera app was found. Choose a photo from the gallery.</string>
+    <string name="frame_leaf">Drag the corners so the box holds one leaf.</string>
+    <string name="analyse">Analyse leaf</string>
+    <string name="rotate">Rotate</string>
+    <string name="retake">Retake</string>
+    <string name="replace">Replace</string>
+    <string name="bad_image">This file could not be opened as a picture.</string>
+    <string name="analysis_failed">The photo could not be analysed. Free some storage space and try again.</string>
+
+    <string name="crop_label">Crop: %1$s</string>
+    <string name="confidence_label">Confidence: %1$s</string>
+    <string name="confidence_meaning">This shows how strongly the model favours this answer. It is not a guarantee.</string>
+    <string name="uncertain_message">We are not confident about this result. Please take another clear photograph or consult an agricultural expert.</string>
+    <string name="unsupported_message">The app cannot judge this photo, so it gives no diagnosis.</string>
+    <string name="disclaimer">AI predictions are preliminary guidance, not a replacement for professional agricultural diagnosis.</string>
+    <string name="possible_title">Possibilities only, not confirmed</string>
+    <string name="not_sure_title">Not sure (maybe %1$s)</string>
+    <string name="cannot_judge">Cannot judge this photo</string>
+    <string name="why_low">The model is torn between answers.</string>
+    <string name="why_unfamiliar">The photo looks unlike the leaves the model learned from.</string>
+    <string name="why_not_leaf">It does not look like a supported coffee or bean leaf.</string>
+    <string name="why_wrong_crop">It does not look like the crop you chose.</string>
+    <string name="why_dark">The photo is too dark.</string>
+    <string name="why_bright">The photo is too bright.</string>
+    <string name="why_blurry">The photo is blurred.</string>
+
+    <string name="about_condition">What it is</string>
+    <string name="symptoms">Common visible symptoms</string>
+    <string name="confused_with">Easily confused with</string>
+    <string name="conditions">Conditions that favour it</string>
+    <string name="prevention">Prevention</string>
+    <string name="practices">Good practice</string>
+    <string name="next_steps">Recommended next steps</string>
+    <string name="sources">Further reading</string>
+    <string name="read_more">Read more in the library</string>
+    <string name="no_dosage">This app gives no chemical names or doses. For treatment, ask an agricultural extension worker and follow locally approved guidance.</string>
+    <string name="photo_credit">Reference photos from open research datasets. See credits on the About page.</string>
+
+    <string name="save">Save to Saved Results</string>
+    <string name="unsave">Remove from Saved Results</string>
+    <string name="notes_title">My observations</string>
+    <string name="notes_hint">Field, date noticed, how many plants…</string>
+    <string name="verify_title">Expert verification</string>
+    <string name="verify_none">Not checked yet</string>
+    <string name="verify_yes">An expert agreed</string>
+    <string name="verify_no">An expert disagreed</string>
+    <string name="ask_expert">Ask an agricultural expert</string>
+    <string name="share_consent">The leaf photo, the result and your notes will be sent through the app you choose next, to the person you choose. Nothing is sent otherwise.</string>
+    <string name="share">Continue</string>
+    <string name="share_text">Please help me check this leaf.\nApp result: %1$s (%2$s)\nDate: %3$s\nMy notes: %4$s\nThe app result is preliminary and not a diagnosis.</string>
+    <string name="share_failed">The photo could not be prepared for sharing.</string>
+    <string name="scan_again">Scan another leaf</string>
+    <string name="delete">Delete</string>
+    <string name="delete_one">Delete this record and its photo? This cannot be undone.</string>
+    <string name="model_label">Model %1$s</string>
+
+    <string name="no_history">No analyses yet. Tap Scan a Leaf to begin.</string>
+    <string name="no_saved">Nothing saved yet. Open a result and tap Save.</string>
+    <string name="compare_pick">Tap two records to compare them.</string>
+    <string name="compare_one_more">Now tap one more.</string>
+    <string name="compare_hint">The older photo is on the left.</string>
+    <string name="show_more">Show more</string>
+    <string name="no_notes">No notes</string>
+
+    <string name="library_hint">Conditions this app knows about. It does not cover every disease.</string>
+    <string name="identify_hint">No photo needed: tick what you see on the leaf to narrow down the possibilities.</string>
+    <string name="tick_signs">What do you see on the leaf?</string>
+    <string name="change_crop">Change crop</string>
+    <string name="signs_match">Matches %1$d of %2$d signs you ticked</string>
+    <string name="identify_warning">Signs overlap between problems, and some are not in this app. Please confirm with an agricultural expert.</string>
+
+    <string name="mission_title">Project mission</string>
+    <string name="mission">To help farmers understand crop health, reach useful agricultural information and make better-informed decisions, even without an internet connection.</string>
+    <string name="project_title">About the project</string>
+    <string name="project">An offline tool that looks at a photo of a coffee or common bean leaf on the phone itself, says what it may be and how sure it is, and says so when it is not sure. Made in Ethiopia for farmers, students and extension workers.</string>
+    <string name="supported_title">Supported crops and classes</string>
+    <string name="limits_title">Model limitations</string>
+    <string name="limits">The photos used to build the model were not collected in Ethiopia. Other diseases, nutrient problems and insect damage can look similar and are not covered. Coffee berry disease and coffee wilt disease are not covered. Always confirm before acting.</string>
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy">Photos, notes and history stay on this phone. The app has no internet access and no account. Data leaves only when you share a result or save a backup yourself. Backups are encrypted with your password; if you forget it they cannot be opened.</string>
+    <string name="credits_title">Data credits</string>
+    <string name="credits">JMuBEN and JMuBEN2 coffee leaf images (Jepkoech and others, Mendeley Data, CC BY 4.0). BRACOL coffee leaf dataset (Krohling, Esgario and Ventura, Mendeley Data, CC BY 4.0). RoCoLe coffee leaf images (Parraga-Alava and others, Mendeley Data, CC BY 4.0). iBean bean leaf images (Makerere AI Lab, MIT licence). PlantDoc (Singh and others, CC BY 4.0). Image network: MobileNetV2 (ONNX Model Zoo), pretrained on ImageNet. Run with ONNX Runtime.</string>
+    <string name="version_label">Version %1$s  -  model %2$s</string>
+    <string name="info_scout_title">Checking your field</string>
+    <string name="info_hygiene_title">Keeping crops healthy</string>
+    <string name="info_expert_title">When to call an extension worker</string>
+    <string name="info_safety_title">If a product is advised</string>
+    <string name="telegram">Telegram: @T_warkim</string>
+
+    <string name="founder_name">Tulu Wario Kimo</string>
+    <string name="founder_role">Founder &amp; Developer  -  Ethiopia</string>
+    <string name="bio_title">Biography</string>
+    <string name="founder_bio">Tulu Wario Kimo is an Ethiopian technology enthusiast and developer interested in artificial intelligence, programming, and practical technology solutions.\n\nComing from a rural farming community in Oromia, he developed an interest in using technology to address challenges affecting local communities.\n\nHis work on crop-leaf disease detection reflects his interest in applying machine learning to agriculture and making useful technological solutions more accessible.\n\nThrough this project, he hopes to contribute to better access to agricultural information and support the adoption of technology in farming communities.</string>
+    <string name="interests_title">Agricultural technology interests</string>
+    <string name="founder_interests">Machine learning for crop health, tools that work without internet, and agricultural information that is easy to understand.</string>
+    <string name="message_title">A message from the founder</string>
+    <string name="founder_message">“I come from a farming community where agriculture is an important part of everyday life. I wanted to explore how artificial intelligence could help address practical agricultural challenges.\n\nThis project represents my effort to connect technology with agriculture and make useful diagnostic information more accessible.\n\nMy hope is that this work will encourage further innovation and contribute to the communities that depend on agriculture.”\n\n— Tulu Wario Kimo\nFounder &amp; Developer</string>
+    <string name="earlier_title">Earlier work</string>
+    <string name="earlier_work">I earlier developed a coffee leaf disease detection model that reached about 93.5% accuracy in its own reported evaluation. That figure belongs to the earlier model. It is not the accuracy of this app, which has a new model tested separately.</string>
+
+    <string name="name_title">Your name (optional)</string>
+    <string name="name_hint">Shown on the home screen</string>
+    <string name="backup_title">Backup and restore</string>
+    <string name="backup_hint">Save your history and photos to one file, protected by a password of at least 6 characters.</string>
+    <string name="backup">Save a backup</string>
+    <string name="restore">Restore from a backup</string>
+    <string name="backup_password">Choose a password for this backup</string>
+    <string name="restore_password">Enter the password of the backup</string>
+    <string name="password_short">The password needs at least 6 characters.</string>
+    <string name="backup_done">Backup saved: %1$d records.</string>
+    <string name="backup_failed">The backup could not be saved.</string>
+    <string name="restore_done">Restored %1$d records.</string>
+    <string name="restore_failed">Could not restore. Check the file and the password.</string>
+    <string name="delete_all">Delete all my data</string>
+    <string name="delete_all_confirm">Delete %1$d records, their photos and your name from this phone? This cannot be undone.</string>
+    <string name="deleted">All data deleted.</string>
+</resources>

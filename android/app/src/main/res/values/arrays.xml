@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="photo_tips">
+        <item>Fill the picture with one affected leaf.</item>
+        <item>Use daylight. Avoid strong shadow and glare.</item>
+        <item>Hold the phone still so the photo is sharp.</item>
+        <item>Keep the whole spot and some healthy leaf visible.</item>
+        <item>Put a plain background behind the leaf if you can.</item>
+    </string-array>
+    <string-array name="unsure_steps">
+        <item>Take another photo in good daylight, closer to the affected area.</item>
+        <item>Photograph the other side of the leaf and a second affected leaf.</item>
+        <item>Show the plant to an agricultural extension worker.</item>
+        <item>Do not buy or spray any chemical because of this result.</item>
+    </string-array>
+    <string-array name="info_scout">
+        <item>Walk through the field regularly, more often in the rainy season.</item>
+        <item>Look at both sides of leaves, including lower and inner branches.</item>
+        <item>Note where problems start and whether they are spreading.</item>
+        <item>Save a photo each week of the same plant to compare.</item>
+    </string-array>
+    <string-array name="info_hygiene">
+        <item>Use healthy seed or seedlings from a trusted source.</item>
+        <item>Give plants enough space so leaves dry quickly.</item>
+        <item>Keep fields weeded and plants well fed.</item>
+        <item>Avoid working among wet plants, which spreads disease.</item>
+        <item>Ask which resistant varieties are recommended for your area.</item>
+    </string-array>
+    <string-array name="info_expert">
+        <item>The problem is spreading quickly or affects many plants.</item>
+        <item>Leaves are falling, or berries or pods are damaged.</item>
+        <item>A whole coffee tree is wilting or dying.</item>
+        <item>The app is not sure, or you doubt its answer.</item>
+    </string-array>
+    <string-array name="info_safety">
+        <item>Use only locally approved products, as advised by a qualified person.</item>
+        <item>Read the label, wear protection and keep children away.</item>
+        <item>Never guess a dose.</item>
+    </string-array>
+</resources>

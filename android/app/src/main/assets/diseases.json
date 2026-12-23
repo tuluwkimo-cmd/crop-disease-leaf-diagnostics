@@ -1,0 +1,107 @@
+{
+ "note": "General educational information. No chemical names or doses on purpose.",
+ "entries": [
+  {
+   "key": "coffee_healthy", "crop": "coffee", "cropName": "Coffee", "name": "Healthy-looking leaf", "scientific": "", "kind": "No disease seen",
+   "description": "The leaf does not show the signs of the coffee problems this app knows. That does not prove the plant is healthy: problems on roots, stems or berries cannot be seen on one leaf.",
+   "symptoms": ["Even green colour", "No spots, powder, tunnels or dead patches"],
+   "signs": ["Even green leaf with no spots"],
+   "conditions": ["Good plant nutrition, suitable shade and regular field care help coffee stay healthy"],
+   "prevention": ["Keep checking the field, especially in the rainy season", "Keep plants well fed and weeded", "Manage shade and prune so air can move through"],
+   "practices": ["Record observations and compare photos over time"],
+   "nextSteps": ["No action is needed for this leaf", "If the plant still looks weak, ask an extension worker to inspect it"],
+   "photos": ["reference/coffee_healthy_1.jpg", "reference/coffee_healthy_2.jpg"],
+   "sources": []
+  },
+  {
+   "key": "coffee_rust", "crop": "coffee", "cropName": "Coffee", "name": "Coffee leaf rust", "scientific": "Hemileia vastatrix", "kind": "Fungal disease",
+   "description": "A fungus that infects coffee leaves. Affected leaves drop early, which weakens the tree and can reduce the harvest.",
+   "symptoms": ["Pale yellow spots on the upper side of the leaf", "Orange powder on the underside of those spots", "Spots that grow and join, with brown dead centres in old ones", "Leaves falling early"],
+   "signs": ["Orange powder under the leaf", "Yellow patches on the leaf", "Leaves falling early"],
+   "confusedWith": "Brown eye spot has a brown ring and pale centre and no orange powder.",
+   "conditions": ["Warm, humid weather", "Rain splash and wind carrying spores", "Dense, poorly ventilated plants", "Weak or poorly fed trees carrying a heavy crop"],
+   "prevention": ["Plant varieties recommended as resistant in your area", "Prune and manage shade so leaves dry quickly", "Keep trees well nourished", "Check the underside of leaves regularly"],
+   "practices": ["Look first at lower leaves, where rust is often noticed early", "Note how many trees are affected and whether it is increasing"],
+   "nextSteps": ["Turn the leaf over and look for orange powder", "Check neighbouring trees", "Report spreading rust to your agricultural extension worker"],
+   "photos": ["reference/coffee_rust_1.jpg", "reference/coffee_rust_2.jpg"],
+   "sources": ["FAO: coffee pests and diseases, fao.org/3/ae939e/ae939e0b.htm", "Coffee manual, assets.publishing.service.gov.uk (U3071)"]
+  },
+  {
+   "key": "coffee_cercospora", "crop": "coffee", "cropName": "Coffee", "name": "Brown eye spot (Cercospora)", "scientific": "Cercospora coffeicola", "kind": "Fungal disease",
+   "description": "A fungus causing round spots on leaves and also marks on berries. It is often a sign that plants are under stress.",
+   "symptoms": ["Round brown spots, often up to about 15 mm", "Light brown or grey centre with a dark brown ring", "Yellow halo around the spot", "Heavy infection can make leaves fall"],
+   "signs": ["Round spot with pale centre and brown ring", "Yellow halo around spots", "Leaves falling early"],
+   "confusedWith": "Leaf rust has orange powder underneath; Phoma makes dark patches mostly on young leaves and tips.",
+   "conditions": ["Poor nutrition", "Too little shade and strong sun", "Water stress", "Wet or humid periods"],
+   "prevention": ["Feed plants properly, especially seedlings in nurseries", "Provide suitable shade", "Water nurseries without keeping leaves wet for long"],
+   "practices": ["Treat it as a warning to check soil fertility and shade"],
+   "nextSteps": ["Check whether affected plants are stressed or under-fed", "Ask an extension worker about plant nutrition"],
+   "photos": ["reference/coffee_cercospora_1.jpg", "reference/coffee_cercospora_2.jpg"],
+   "sources": ["Pacific Pests fact sheet 142, apps.lucidcentral.org (coffee brown eye spot)", "FAO: coffee pests and diseases, fao.org/3/ae939e/ae939e0b.htm"]
+  },
+  {
+   "key": "coffee_phoma", "crop": "coffee", "cropName": "Coffee", "name": "Phoma leaf spot / blight", "scientific": "Phoma species", "kind": "Fungal disease",
+   "description": "A fungus that attacks mainly young leaves and shoot tips, particularly in cool, windy and damp places.",
+   "symptoms": ["Dark brown to black patches, often at the leaf edge or tip", "Young leaves that are twisted or curled", "Dying shoot tips in severe cases"],
+   "signs": ["Dark patches at leaf edge or tip", "Young leaves twisted or shoot tips dying"],
+   "confusedWith": "Brown eye spot makes round spots with a pale centre.",
+   "conditions": ["Cool temperatures at higher altitude", "Cold wind that injures young leaves", "Long wet or misty periods"],
+   "prevention": ["Use windbreaks and suitable shade in exposed places", "Keep nursery plants from staying wet", "Remove badly affected shoots"],
+   "practices": ["Watch new growth after cold, wet weather"],
+   "nextSteps": ["Inspect young leaves and shoot tips on several trees", "Ask an extension worker to confirm, as other blights look similar"],
+   "photos": ["reference/coffee_phoma_1.jpg", "reference/coffee_phoma_2.jpg"],
+   "sources": ["IRD review of coffee diseases, horizon.documentation.ird.fr (010087432)"]
+  },
+  {
+   "key": "coffee_miner", "crop": "coffee", "cropName": "Coffee", "name": "Coffee leaf miner", "scientific": "Leucoptera species", "kind": "Insect pest (not a disease)",
+   "description": "Small moth caterpillars feed inside the leaf, leaving pale then brown blotches. Low levels are often harmless because natural enemies control them.",
+   "symptoms": ["Irregular blotches or mines in the leaf", "Thin papery skin over the damaged area that can be lifted", "Tiny larvae or droppings inside the mine"],
+   "signs": ["Papery blotch that peels, or tunnel inside the leaf", "Yellow patches on the leaf"],
+   "confusedWith": "Fungal spots do not peel open like a mine.",
+   "conditions": ["Dry, warm periods", "Loss of natural enemies, for example after broad insecticide use"],
+   "prevention": ["Protect natural enemies by avoiding unnecessary spraying", "Keep suitable shade", "Keep the field weeded and trees healthy"],
+   "practices": ["Count how many leaves are mined before deciding anything"],
+   "nextSteps": ["Open a mine and look for a larva", "If many leaves are affected, ask an extension worker"],
+   "photos": ["reference/coffee_miner_1.jpg", "reference/coffee_miner_2.jpg"],
+   "sources": ["FAO: coffee pests and diseases, fao.org/3/ae939e/ae939e0b.htm", "Coffee manual, assets.publishing.service.gov.uk (U3071)"]
+  },
+  {
+   "key": "bean_healthy", "crop": "bean", "cropName": "Common bean", "name": "Healthy-looking leaf", "scientific": "", "kind": "No disease seen",
+   "description": "The leaf does not show signs of angular leaf spot or bean rust. Other problems may still be present elsewhere on the plant.",
+   "symptoms": ["Even green leaflets", "No angular spots or rusty pimples"],
+   "signs": ["Even green leaf with no spots"],
+   "conditions": ["Clean seed, crop rotation and good spacing help beans stay healthy"],
+   "prevention": ["Use clean seed", "Rotate beans with non-legume crops", "Avoid working in the field while plants are wet"],
+   "practices": ["Check the field weekly, more often around flowering"],
+   "nextSteps": ["No action is needed for this leaf", "Keep watching the crop"],
+   "photos": ["reference/bean_healthy_1.jpg", "reference/bean_healthy_2.jpg"],
+   "sources": []
+  },
+  {
+   "key": "bean_als", "crop": "bean", "cropName": "Common bean", "name": "Angular leaf spot", "scientific": "Pseudocercospora griseola", "kind": "Fungal disease",
+   "description": "A fungus of common bean that causes angular spots on leaves and can also mark pods and seed.",
+   "symptoms": ["Grey to brown spots with straight edges, limited by the veins", "Yellow halo around some spots", "Grey fuzzy growth under the spots in humid weather", "Sunken or brown marks on pods"],
+   "signs": ["Angular spots limited by veins", "Yellow halo around spots"],
+   "confusedWith": "Rust makes raised reddish-brown pimples that rub off as powder.",
+   "conditions": ["Moderate to warm temperatures with humid spells", "Infected seed", "Old bean residue left in the field"],
+   "prevention": ["Plant clean seed and recommended resistant varieties", "Remove or bury bean residue", "Rotate with other crops"],
+   "practices": ["Do not save seed from badly affected plants"],
+   "nextSteps": ["Look under the spots and check the pods", "Ask an extension worker about resistant varieties for next season"],
+   "photos": ["reference/bean_als_1.jpg", "reference/bean_als_2.jpg"],
+   "sources": ["Pacific Pests fact sheet 216, apps.lucidcentral.org (bean angular leaf spot)", "University of Florida IFAS, ask.ifas.ufl.edu/publication/pg041"]
+  },
+  {
+   "key": "bean_rust", "crop": "bean", "cropName": "Common bean", "name": "Bean rust", "scientific": "Uromyces appendiculatus", "kind": "Fungal disease",
+   "description": "A fungus that forms rusty pustules on bean leaves and pods. Heavy attack before or during flowering can reduce yield.",
+   "symptoms": ["Tiny pale raised dots at first", "Reddish-brown powdery pustules, often ringed with yellow", "Yellowing and early leaf fall"],
+   "signs": ["Raised rusty pimples that rub off as powder", "Yellow halo around spots", "Leaves falling early"],
+   "confusedWith": "Angular leaf spot is flat, with straight edges along the veins.",
+   "conditions": ["Cool to mild, wet or dewy weather", "Wind carrying spores from other fields", "Dense planting"],
+   "prevention": ["Grow recommended resistant varieties", "Rotate crops and remove or bury bean residue", "Plant at the recommended time", "Avoid very dense planting"],
+   "practices": ["Scout from before flowering, when the crop is most at risk"],
+   "nextSteps": ["Rub a spot gently: rust leaves reddish powder on the finger", "Ask an extension worker if it appears before flowering"],
+   "photos": ["reference/bean_rust_1.jpg", "reference/bean_rust_2.jpg"],
+   "sources": ["Colorado State University Extension, extension.colostate.edu/resource/rust-of-dry-beans", "University of Florida IFAS, ask.ifas.ufl.edu/publication/pg041"]
+  }
+ ]
+}
