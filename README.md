@@ -1,7 +1,41 @@
+<p align="center"><img src="brand/app-icon-512.png" width="160" alt="Leaf Diagnostics"></p>
+
 # Crop-Disease Leaf Diagnostics
 
-**Identify. Understand. Protect.**
+**Identify. Understand. Protect.** An offline Android app that looks at a photo of a coffee or common bean leaf,
+says what it may be and how sure it is, and says so when it is not sure.
+Made in Ethiopia by **Tulu Wario Kimo**, Founder & Developer (Telegram [@T_warkim](https://t.me/T_warkim)).
 
-An offline Android app that looks at a photo of a coffee or common bean leaf, says what it may be and how sure it is, and says so when it is not sure. Made in Ethiopia by Tulu Wario Kimo.
+## Download
+Get **leaf-diagnostics.apk** from the [latest release](https://github.com/tuluwkimo-cmd/crop-disease-leaf-diagnostics/releases/latest).
+Android 7.0 or newer. No account, no permissions, no internet needed.
 
-The project is being finished: the trained model, test results and APK are on their way.
+## Why
+Farmers in rural Ethiopia often have little internet and few experts nearby, and leaf diseases are noticed late.
+This app works entirely on the phone and treats "I am not sure" as a proper answer.
+
+## What it does
+- Take or choose a photo, frame the leaf, get a result with a confidence score.
+- Says **not sure** or **cannot judge** for unclear photos and unfamiliar leaves.
+- Disease library, identification by visible signs, history, saved results, notes, side-by-side comparison.
+- Encrypted backup and restore. Share a result with an expert only when you choose.
+
+## Supported classes
+Coffee: healthy, leaf rust, brown eye spot, Phoma, leaf miner. Common bean: healthy, angular leaf spot, rust.
+It does **not** cover other crops, coffee berry disease, coffee wilt or nutrient problems.
+
+## Screenshots
+<p><img src="screenshots/01_home.png" width="200"> <img src="screenshots/02_scan.png" width="200">
+<img src="screenshots/03_result.png" width="200"> <img src="screenshots/05_library.png" width="200"></p>
+
+## Results on photos not used in training
+RESULTS_HERE
+
+Full report: [docs/TEST_REPORT.md](docs/TEST_REPORT.md). An earlier coffee model by the author reported about 93.5%
+accuracy in its own evaluation; that is a different model and is **not** a figure for this app.
+
+## Documentation
+[Install and build](docs/INSTALL.md) · [Technical notes and database](docs/TECHNICAL.md) ·
+[Data used](docs/DATASETS.md) · [Test report](docs/TEST_REPORT.md) · [Adding crops](docs/ADDING_CROPS.md)
+
+AI predictions are preliminary guidance, not a replacement for professional agricultural diagnosis.

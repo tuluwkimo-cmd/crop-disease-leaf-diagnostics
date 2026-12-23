@@ -9,6 +9,7 @@ import io
 import json
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
 from PIL import Image, ImageEnhance, ImageFilter
@@ -41,14 +42,15 @@ def softmax(z):
 
 
 def measure(rows, change=None):
-    arrays, q = [], []
-    for it in rows:
+    def one(it):
         im = load(it, 512)  # the cropped, padded leaf, larger than the model input
         if change:
             im = change(im)
-        arrays.append(to_array(im))
-        q.append(quality_numbers(im))
-    return head_forward(head, backbone.arrays(arrays)), q
+        return to_array(im), quality_numbers(im)
+
+    with ThreadPoolExecutor(8) as pool:
+        arrays, q = zip(*pool.map(one, rows))
+    return head_forward(head, backbone.arrays(list(arrays))), list(q)
 
 
 def pick(split, source=None):

@@ -13,7 +13,7 @@ public final class QualityCheck {
     private static final int SIZE = 256;
 
     public static List<String> problems(Bitmap photo, ModelInfo info) {
-        Bitmap b = ImagePrep.resize(photo, SIZE, SIZE);
+        Bitmap b = ImagePrep.resize(ImagePrep.padSquare(photo), SIZE, SIZE);  // as model/evaluate.py sees it
         int[] px = new int[SIZE * SIZE];
         b.getPixels(px, 0, SIZE, 0, 0, SIZE, SIZE);
         float[] gray = new float[px.length];

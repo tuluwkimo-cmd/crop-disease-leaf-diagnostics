@@ -104,6 +104,11 @@ def manifest(data):
     items = []
 
     def add(path, label, split, source, **extra):
+        try:  # the published folders hold a few stray files that are not photos
+            with Image.open(path):
+                pass
+        except OSError:
+            return
         items.append(dict(path=path.replace("\\", "/"), label=label, split=split, source=source, **extra))
 
     # BRACOL: one photo per leaf, so a split by photo does not leak. 70 / 10 / 20 per class.
