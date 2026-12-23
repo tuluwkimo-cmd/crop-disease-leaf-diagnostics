@@ -27,7 +27,14 @@
             </intent-filter>
         </activity>
         <activity android:name=".ui.MainActivity" />
-        <activity android:name=".ui.ScanActivity" android:label="@string/scan_title" />
+        <!-- Also reachable from "Share" in a gallery or chat app. -->
+        <activity android:name=".ui.ScanActivity" android:label="@string/scan_title" android:exported="true">
+            <intent-filter android:label="@string/scan_title">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity>
         <activity android:name=".ui.ResultActivity" android:label="@string/result_title"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".ui.HistoryActivity" android:label="@string/history_title" />

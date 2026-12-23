@@ -63,6 +63,18 @@ public class ScanActivity extends BaseActivity {
             }
         }
         build();
+        if (state == null) openShared(getIntent());
+    }
+
+    /** A photo shared into the app. Only content:// addresses, never a path to our own files. */
+    private void openShared(Intent intent) {
+        if (!Intent.ACTION_SEND.equals(intent.getAction())) return;
+        Uri uri = intent.getParcelableExtra(Intent.EXTRA_STREAM);
+        if (uri != null && "content".equals(uri.getScheme())
+                && !(getPackageName() + ".files").equals(uri.getAuthority())) {
+            crop = Decision.ANY;   // the sharer was not asked which crop it is
+            load(uri);
+        }
     }
 
     @Override

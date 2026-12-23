@@ -3,7 +3,7 @@
 |---|---|---|---|
 | BRACOL (coffee leaves, studio) | train / validation / test, split by leaf | CC BY 4.0 | data.mendeley.com/datasets/yy2k5y8mxg |
 | JMuBEN and JMuBEN2 (coffee close-ups, Kenya) | training only | CC BY 4.0 | data.mendeley.com/datasets/t2r6rszp5c and /tgv3zb82nd |
-| RoCoLe (robusta coffee, field photos) | outside test only | CC BY 4.0 | data.mendeley.com/datasets/c5yvn32dzg |
+| RoCoLe (robusta coffee, field photos) | split by plant: 60% train, 10% validation, 30% test | CC BY 4.0 | data.mendeley.com/datasets/c5yvn32dzg |
 | iBean (common bean, field, Uganda) | publisher's train / validation / test | MIT | huggingface.co/datasets/AI-Lab-Makerere/beans |
 | PlantDoc (other crops) | "other" class; six crops held back to test refusal | CC BY 4.0 | github.com/pratikkayal/PlantDoc-Dataset |
 

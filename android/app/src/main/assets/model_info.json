@@ -1,0 +1,33 @@
+{
+ "version": "1.0",
+ "model_file": "leaf_model.onnx",
+ "input_size": 224,
+ "head_file": "head.bin",
+ "feature_name": "464",
+ "features": 1280,
+ "hidden": 256,
+ "prototypes": 15,
+ "classes": [
+  "coffee_healthy",
+  "coffee_rust",
+  "coffee_cercospora",
+  "coffee_phoma",
+  "coffee_miner",
+  "bean_healthy",
+  "bean_als",
+  "bean_rust",
+  "other"
+ ],
+ "temperature": 0.75,
+ "thresholds": {
+  "min_confidence": 0.92,
+  "min_similarity": 0.8063,
+  "min_crop_share": 0.5
+ },
+ "quality": {
+  "min_brightness": 45.0,
+  "max_brightness": 235.0,
+  "min_sharpness": 41.0
+ },
+ "summary": "Tested on photos not used in training. coffee (studio photos): answered 51% of 271, 98% of answers correct; bean (field photos): answered 73% of 128, 100% of answers correct; coffee field photos (robusta, Ecuador; plants not seen in training): answered 59% of 417, 93% of answers correct."
+}

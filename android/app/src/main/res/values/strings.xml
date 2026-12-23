@@ -105,7 +105,7 @@
     <string name="project">An offline tool that looks at a photo of a coffee or common bean leaf on the phone itself, says what it may be and how sure it is, and says so when it is not sure. Made in Ethiopia for farmers, students and extension workers.</string>
     <string name="supported_title">Supported crops and classes</string>
     <string name="limits_title">Model limitations</string>
-    <string name="limits">The photos used to build the model were not collected in Ethiopia. Other diseases, nutrient problems and insect damage can look similar and are not covered. Coffee berry disease and coffee wilt disease are not covered. Always confirm before acting.</string>
+    <string name="limits">The photos used to build the model were not collected in Ethiopia. Other diseases, nutrient problems and insect damage can look similar and are not covered. Coffee berry disease and coffee wilt disease are not covered. Brown eye spot is the weakest class and is often missed. Always confirm before acting.</string>
     <string name="privacy_title">Privacy</string>
     <string name="privacy">Photos, notes and history stay on this phone. The app has no internet access and no account. Data leaves only when you share a result or save a backup yourself. Backups are encrypted with your password; if you forget it they cannot be opened.</string>
     <string name="credits_title">Data credits</string>

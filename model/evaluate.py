@@ -136,7 +136,7 @@ report = {"classes": CLASSES, "temperature": round(T, 2), "thresholds": threshol
           "tests": {}, "robustness": {}, "unsupported_plants": {}}
 
 sets = {"coffee_bracol": pick("test", "bracol"), "bean_ibean": pick("test", "beans"),
-        "coffee_field_rocole": pick("external")}
+        "coffee_field_rocole": pick("test", "rocole")}
 cache = {}
 for name, rows in sets.items():
     if not rows:
@@ -196,11 +196,14 @@ json.dump(report, open(f"{OUT}/report.json", "w"), indent=1)
 t = report["tests"]
 line = []
 for key, label in (("coffee_bracol", "coffee (studio photos)"), ("bean_ibean", "bean (field photos)"),
-                   ("coffee_field_rocole", "coffee field photos from another country")):
+                   ("coffee_field_rocole", "coffee field photos (robusta, Ecuador; plants not seen in training)")):
     if key in t:
         s = t[key]["crop_chosen"]
         right = "none" if s["accuracy_when_answered"] is None else f"{100 * s['accuracy_when_answered']:.0f}%"
-        line.append(f"{label}: answered {100 * s['answered_share']:.0f}% of {s['photos']}, {right} of answers correct")
+        if s["answered_share"] < 0.05:
+            line.append(f"{label}: gives an answer for almost none of {s['photos']} photos")
+        else:
+            line.append(f"{label}: answered {100 * s['answered_share']:.0f}% of {s['photos']}, {right} of answers correct")
 info = {"version": "1.0", "model_file": "leaf_model.onnx", "input_size": SIZE,
         "head_file": "head.bin", "feature_name": about["feature_name"], "features": about["features"],
         "hidden": about["hidden"], "prototypes": about["prototypes"], "classes": CLASSES,

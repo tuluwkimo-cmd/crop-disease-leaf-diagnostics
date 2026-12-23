@@ -1,0 +1,553 @@
+{
+ "classes": [
+  "coffee_healthy",
+  "coffee_rust",
+  "coffee_cercospora",
+  "coffee_phoma",
+  "coffee_miner",
+  "bean_healthy",
+  "bean_als",
+  "bean_rust",
+  "other"
+ ],
+ "temperature": 0.75,
+ "thresholds": {
+  "min_confidence": 0.92,
+  "min_similarity": 0.8063,
+  "min_crop_share": 0.5
+ },
+ "quality": {
+  "min_brightness": 45.0,
+  "max_brightness": 235.0,
+  "min_sharpness": 41.0
+ },
+ "training_pictures": {
+  "coffee_healthy": 974,
+  "coffee_rust": 1085,
+  "coffee_cercospora": 495,
+  "coffee_phoma": 642,
+  "coffee_miner": 577,
+  "bean_healthy": 341,
+  "bean_als": 345,
+  "bean_rust": 348,
+  "other": 1100
+ },
+ "tests": {
+  "coffee_bracol": {
+   "crop_chosen": {
+    "photos": 271,
+    "forced_accuracy": 0.8266,
+    "answered_share": 0.5129,
+    "accuracy_when_answered": 0.9784,
+    "confidently_wrong_share": 0.0111,
+    "not_sure_share": 0.4871,
+    "refused_share": 0.0
+   },
+   "crop_not_chosen": {
+    "photos": 271,
+    "forced_accuracy": 0.8266,
+    "answered_share": 0.5055,
+    "accuracy_when_answered": 0.9781,
+    "confidently_wrong_share": 0.0111,
+    "not_sure_share": 0.4945,
+    "refused_share": 0.0
+   },
+   "per_class": {
+    "coffee_healthy": {
+     "photos": 29,
+     "precision": 0.743,
+     "recall": 0.897,
+     "f1": 0.812
+    },
+    "coffee_rust": {
+     "photos": 93,
+     "precision": 0.907,
+     "recall": 0.839,
+     "f1": 0.872
+    },
+    "coffee_cercospora": {
+     "photos": 28,
+     "precision": 0.643,
+     "recall": 0.321,
+     "f1": 0.429
+    },
+    "coffee_phoma": {
+     "photos": 70,
+     "precision": 0.877,
+     "recall": 0.914,
+     "f1": 0.895
+    },
+    "coffee_miner": {
+     "photos": 51,
+     "precision": 0.746,
+     "recall": 0.922,
+     "f1": 0.825
+    }
+   },
+   "confusion_matrix": [
+    [
+     26,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     78,
+     4,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     5,
+     9,
+     6,
+     7,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0,
+     64,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     2,
+     47,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "bean_ibean": {
+   "crop_chosen": {
+    "photos": 128,
+    "forced_accuracy": 0.9453,
+    "answered_share": 0.7266,
+    "accuracy_when_answered": 1.0,
+    "confidently_wrong_share": 0.0,
+    "not_sure_share": 0.2734,
+    "refused_share": 0.0
+   },
+   "crop_not_chosen": {
+    "photos": 128,
+    "forced_accuracy": 0.9453,
+    "answered_share": 0.7188,
+    "accuracy_when_answered": 1.0,
+    "confidently_wrong_share": 0.0,
+    "not_sure_share": 0.2812,
+    "refused_share": 0.0
+   },
+   "per_class": {
+    "bean_healthy": {
+     "photos": 42,
+     "precision": 1.0,
+     "recall": 0.976,
+     "f1": 0.988
+    },
+    "bean_als": {
+     "photos": 43,
+     "precision": 0.911,
+     "recall": 0.953,
+     "f1": 0.932
+    },
+    "bean_rust": {
+     "photos": 43,
+     "precision": 0.929,
+     "recall": 0.907,
+     "f1": 0.918
+    }
+   },
+   "confusion_matrix": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     41,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     41,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     39,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "coffee_field_rocole": {
+   "crop_chosen": {
+    "photos": 417,
+    "forced_accuracy": 0.8585,
+    "answered_share": 0.5875,
+    "accuracy_when_answered": 0.9347,
+    "confidently_wrong_share": 0.0384,
+    "not_sure_share": 0.4005,
+    "refused_share": 0.012
+   },
+   "crop_not_chosen": {
+    "photos": 417,
+    "forced_accuracy": 0.8585,
+    "answered_share": 0.5851,
+    "accuracy_when_answered": 0.9344,
+    "confidently_wrong_share": 0.0384,
+    "not_sure_share": 0.4029,
+    "refused_share": 0.012
+   },
+   "per_class": {
+    "coffee_healthy": {
+     "photos": 236,
+     "precision": 0.839,
+     "recall": 0.949,
+     "f1": 0.891
+    },
+    "coffee_rust": {
+     "photos": 181,
+     "precision": 0.924,
+     "recall": 0.74,
+     "f1": 0.822
+    }
+   },
+   "confusion_matrix": [
+    [
+     224,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     43,
+     134,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "robustness": {
+  "as_taken": {
+   "photos": 399,
+   "forced_accuracy": 0.8647,
+   "answered_share": 0.5815,
+   "accuracy_when_answered": 0.9871,
+   "confidently_wrong_share": 0.0075,
+   "not_sure_share": 0.4185,
+   "refused_share": 0.0
+  },
+  "dark": {
+   "photos": 399,
+   "forced_accuracy": 0.7694,
+   "answered_share": 0.1103,
+   "accuracy_when_answered": 1.0,
+   "confidently_wrong_share": 0.0,
+   "not_sure_share": 0.8897,
+   "refused_share": 0.0
+  },
+  "bright": {
+   "photos": 399,
+   "forced_accuracy": 0.8421,
+   "answered_share": 0.5363,
+   "accuracy_when_answered": 0.972,
+   "confidently_wrong_share": 0.015,
+   "not_sure_share": 0.4637,
+   "refused_share": 0.0
+  },
+  "blurred": {
+   "photos": 399,
+   "forced_accuracy": 0.7419,
+   "answered_share": 0.0,
+   "accuracy_when_answered": null,
+   "confidently_wrong_share": 0.0,
+   "not_sure_share": 0.9925,
+   "refused_share": 0.0075
+  },
+  "turned_90": {
+   "photos": 399,
+   "forced_accuracy": 0.8396,
+   "answered_share": 0.5138,
+   "accuracy_when_answered": 0.9756,
+   "confidently_wrong_share": 0.0125,
+   "not_sure_share": 0.4862,
+   "refused_share": 0.0
+  },
+  "tilted_30": {
+   "photos": 399,
+   "forced_accuracy": 0.792,
+   "answered_share": 0.4937,
+   "accuracy_when_answered": 0.9543,
+   "confidently_wrong_share": 0.0226,
+   "not_sure_share": 0.5038,
+   "refused_share": 0.0025
+  },
+  "low_quality_jpeg": {
+   "photos": 399,
+   "forced_accuracy": 0.807,
+   "answered_share": 0.5088,
+   "accuracy_when_answered": 0.9655,
+   "confidently_wrong_share": 0.0175,
+   "not_sure_share": 0.4912,
+   "refused_share": 0.0
+  }
+ },
+ "unsupported_plants": {
+  "coffee": {
+   "photos": 654,
+   "wrongly_diagnosed_share": 0.0,
+   "not_sure_share": 0.0306,
+   "refused_share": 0.9694
+  },
+  "bean": {
+   "photos": 654,
+   "wrongly_diagnosed_share": 0.0,
+   "not_sure_share": 0.0,
+   "refused_share": 1.0
+  },
+  "any": {
+   "photos": 654,
+   "wrongly_diagnosed_share": 0.0,
+   "not_sure_share": 0.0306,
+   "refused_share": 0.9694
+  }
+ },
+ "train_forced_accuracy": 0.9777,
+ "desktop_ms_per_photo": 48.7
+}

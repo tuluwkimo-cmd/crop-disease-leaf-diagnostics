@@ -178,7 +178,7 @@ def manifest(data):
 
 
 def rocole(data):
-    """Field photos of robusta leaves. Never used for training in the first model: an outside test."""
+    """Field photos of robusta leaves, split by plant: 60% train, 10% validation, 30% test."""
     ann = glob.glob(f"{data}/rocole/x/**/*.json", recursive=True)
     photos = {os.path.basename(p): p for p in glob.glob(f"{data}/rocole/x/**/*.jpg", recursive=True)}
     out = []
@@ -205,9 +205,15 @@ def rocole(data):
                     extra["full_size"] = im.size
                 xs, ys = zip(*points)
                 extra["crop"] = (min(xs), min(ys), max(xs), max(ys))
-            plant = re.search(r"P(\d+)", name)
-            out.append(dict(path=photos[name].replace("\\", "/"), label=key, split="external", source="rocole",
-                            plant=int(plant.group(1)) if plant else 0, **extra))
+            plant = re.match(r"C\d+P\d+", name)
+            out.append(dict(path=photos[name].replace("\\", "/"), label=key, split="train", source="rocole",
+                            plant=plant.group(0) if plant else name, **extra))
         if out:
             break
+    plants = sorted({i["plant"] for i in out})
+    random.Random(SEED).shuffle(plants)
+    n = len(plants)
+    where = {p: "train" if k < 0.6 * n else "val" if k < 0.7 * n else "test" for k, p in enumerate(plants)}
+    for i in out:
+        i["split"] = where[i["plant"]]
     return out
