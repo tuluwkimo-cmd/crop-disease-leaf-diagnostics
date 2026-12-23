@@ -56,8 +56,12 @@ blurred. Thresholds are set on validation photos by `model/evaluate.py`.
 ```
 pip install numpy pillow onnxruntime
 cd model
-python train.py <data> mobilenetv2-12.onnx <out>
+python fetch_data.py <data>
+python train.py <data> <data>/mobilenetv2-12.onnx <out>
 python evaluate.py <out>
 ```
+The splits used for version 1.0 are listed in `model/release/splits.csv`. `fetch_data.py` puts into one
+file the steps that were run by hand for this release; it has not been run as a single script.
+
 Then copy `leaf_model.onnx`, `head.bin` and `model_info.json` from `<out>` into
 `android/app/src/main/assets/`.
